@@ -1,8 +1,8 @@
 Welcome to the software-2 wiki!
 
-iteration 1 : clean up code & add in packages
-iteration 2 : start threads
-iteration 3 : add in extended requirements
+1. iteration 1 : clean up code & add in packages
+2. iteration 2 : start threads
+3. iteration 3 : add in extended requirements
 
 **Back log**
 * Clean up code
